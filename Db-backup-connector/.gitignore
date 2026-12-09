@@ -1,0 +1,42 @@
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+vendor/
+
+# Build outputs
+/build/bin/
+/build/collector.exe
+
+# NSIS installer artifacts
+# project.nsi is generated once and customised; we DO commit it.
+# wails_tools.nsh is regenerated on every `wails build -nsis` and
+# the WebView2 bootstrapper is downloaded fresh, so neither belongs
+# in the repo.
+/build/windows/installer/wails_tools.nsh
+/build/windows/installer/tmp/
+
+# Frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/package.json.md5
+/frontend/tsconfig.tsbuildinfo
+!/frontend/dist/.gitkeep
+
+# Wails generated
+/frontend/wailsjs/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / local data
+*.log
+/local/

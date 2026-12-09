@@ -1,0 +1,31 @@
+# Compiled binaries
+/bin/
+/dist/
+/ekbak
+/ekbak.exe
+
+# Agent token storage (sensitive)
+.agent_token
+
+# Local configuration (contains server URL)
+config.json
+
+# Temporary backup workspace
+/temp_backups/
+
+# Log files
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# User request: docs directory in gitignore
+/docs/
+
